@@ -1,0 +1,17 @@
+{% extends 'layout.html.twig' %}
+
+{% block title %}Products{% endblock %}
+
+{% block content %}
+<h2 class="text-xl font-semibold mb-4">Products</h2>
+
+<ul class="bg-white p-4 rounded shadow">
+    {% for product in products %}
+        <li class="flex justify-between border-b py-2">
+            <span>{{ product.name }}</span>
+            <span>{{ product.stock }}</span>
+        </li>
+    
+    {% endfor %}
+</ul>
+{% endblock %}
